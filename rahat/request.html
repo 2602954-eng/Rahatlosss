@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Request relief | Rahat</title>
+<meta name="claude:search" content="Public form to request disaster relief for an affected area: area name, province, severity, people affected, and units of food, water, medicine and shelter needed. Shows a reference number and priority score, and lists recent requests. Saved in the browser and visible in the portal.">
+<meta name="description" content="Send a relief request for an affected area. It is ranked by urgency and appears in the Rahat portal.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Source+Sans+3:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>.i { width: 18px; height: 18px; flex: none; }</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-table" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M9 4v16"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></symbol>
+    <symbol id="i-edit" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h4L19 9l-4-4L4 16v4z"/><path d="M13 7l4 4"/></symbol>
+    <symbol id="i-trash" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13M10 11v5M14 11v5"/></symbol>
+    <symbol id="i-sort" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h11M4 18h6"/></symbol>
+    <symbol id="i-box" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8l9-5 9 5v8l-9 5-9-5V8z"/><path d="M3 8l9 5 9-5M12 13v8"/></symbol>
+    <symbol id="i-truck" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6h11v10H2zM13 10h5l3 3v3h-8"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></symbol>
+    <symbol id="i-doc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 13h7M9 17h7"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 12l3 3 5-6"/></symbol>
+    <symbol id="i-clip" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4h6v3H9zM9 12h6M9 16h4"/></symbol>
+    <symbol id="i-gauge" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17a8 8 0 1 1 16 0"/><path d="M12 17l4-6"/></symbol>
+  
+    <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></symbol>
+    <symbol id="i-sat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="6" height="6" rx="1" transform="rotate(45 12 12)"/><path d="M3 9l4 4M17 11l4 4M5 19c4-1 8-5 9-9"/></symbol>
+    <symbol id="i-map" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2-6-2zM9 4v14M15 6v14"/></symbol>
+    <symbol id="i-db" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v6c0 1.7 3.6 3 8 3s8-1.3 8-3V6M4 12v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></symbol>
+    <symbol id="i-radio" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="9" width="18" height="11" rx="2"/><path d="M7 9l10-5M8 14h5M16 14h2"/></symbol>
+    <symbol id="i-drone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="18" r="2.5"/><rect x="9.5" y="9.5" width="5" height="5" rx="1"/><path d="M8 8l2 2M16 8l-2 2M8 16l2-2M16 16l-2-2"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></symbol>
+    <symbol id="i-bell" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9a6 6 0 0 1 12 0c0 6 2 7 2 7H4s2-1 2-7M10 20a2 2 0 0 0 4 0"/></symbol>
+  </defs>
+</svg>
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Rahat, disaster relief management, home"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#12355b"/><path d="M20 9v22M9 20h22" stroke="#fff" stroke-width="5" stroke-linecap="round"/><circle cx="31" cy="9" r="4.5" fill="#e8a317"/></svg><span>Rahat<small>Disaster Relief Management</small></span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navList">Menu</button>
+    <nav aria-label="Main"><ul id="navList"><li><a href="index.html">Home</a></li><li><a href="services.html">Services</a></li><li><a href="portal.html">Portal</a></li><li><a href="impact.html">Impact</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="about.html">About</a></li><li class="cta-li"><a class="btn btn-primary btn-sm" href="request.html">Request relief</a></li></ul></nav>
+  </div>
+</header>
+<main id="top">
+<section class="banner"><div class="wrap">
+  <div class="eyebrow">Request relief</div>
+  <h1>Tell us what an affected area needs.</h1>
+  <p class="lead">Fill in the form. Your request receives a reference number and a priority score, and appears in the management portal.</p>
+</div></section>
+
+<section>
+  <div class="wrap reqgrid">
+    <div>
+      <form class="formcard big" id="helpForm" novalidate>
+        <h3>Relief request</h3>
+        <div class="fgrid2">
+          <div class="fld"><label for="area">Area name</label><input type="text" id="area" autocomplete="off" placeholder="e.g. Dadu"><div class="err" id="e_area"></div></div>
+          <div class="fld"><label for="region">Province or region</label><select id="region"><option value="">Choose...</option><option value="Punjab">Punjab</option><option value="Sindh">Sindh</option><option value="Khyber Pakhtunkhwa">Khyber Pakhtunkhwa</option><option value="Balochistan">Balochistan</option><option value="Gilgit-Baltistan">Gilgit-Baltistan</option><option value="Azad Kashmir">Azad Kashmir</option><option value="Islamabad">Islamabad</option></select><div class="err" id="e_region"></div></div>
+          <div class="fld"><label for="sev">Severity</label><select id="sev"><option value="1">1 - Low</option><option value="2">2 - Minor</option><option value="3" selected>3 - Serious</option><option value="4">4 - Severe</option><option value="5">5 - Critical</option></select><div class="err"></div></div>
+          <div class="fld"><label for="pop">People affected</label><input type="text" id="pop" inputmode="numeric" autocomplete="off" placeholder="e.g. 2500"><div class="err" id="e_pop"></div></div>
+          <div class="fld"><label for="n0">Food needed (packs)</label><input type="text" id="n0" inputmode="numeric" value="0"><div class="err" id="e_n0"></div></div>
+          <div class="fld"><label for="n1">Water needed (litres)</label><input type="text" id="n1" inputmode="numeric" value="0"><div class="err" id="e_n1"></div></div>
+          <div class="fld"><label for="n2">Medicine needed (kits)</label><input type="text" id="n2" inputmode="numeric" value="0"><div class="err" id="e_n2"></div></div>
+          <div class="fld"><label for="n3">Shelter needed (tents)</label><input type="text" id="n3" inputmode="numeric" value="0"><div class="err" id="e_n3"></div></div>
+        </div>
+        <div class="formrow"><button class="btn btn-primary" type="submit">Send request</button><span class="msg" id="helpMsg" role="status"></span></div>
+      </form>
+      <div class="donecard" id="helpDone" hidden>
+        <div class="tick"><svg class="i" style="width:34px;height:34px"><use href="#i-check"/></svg></div>
+        <h3>Request received</h3>
+        <p>Your request for <b id="doneArea"></b> was saved.</p>
+        <div class="break"><div><strong id="doneRef"></strong>reference number</div><div><strong id="doneScore"></strong>priority score <span id="doneBand" class="pill mid"></span></div></div>
+        <div class="hero-cta" style="margin-top:20px"><a class="btn btn-dark btn-sm" href="portal.html">See it in the portal</a><button class="btn btn-line btn-sm" id="again" type="button">Send another request</button></div>
+      </div>
+    </div>
+    <aside>
+      <div class="sidecard"><h3>What happens next</h3>
+        <ol class="nextsteps"><li><b>Received.</b> The request is checked and stored.</li><li><b>Ranked.</b> It is scored from severity and people affected, then placed in the priority list.</li><li><b>Served.</b> When supplies are allocated, its status changes to Partial or Fulfilled.</li></ol></div>
+      <div class="sidecard"><h3>Recent requests</h3><ul class="recent" id="recent"></ul><p class="source" style="margin:12px 0 0">Shown from this browser. Sample requests are fictional.</p></div>
+    </aside>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div>
+      <a class="brand" href="index.html" style="color:#fff;margin-bottom:12px"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#1f7a8c"/><path d="M20 9v22M9 20h22" stroke="#fff" stroke-width="5" stroke-linecap="round"/><circle cx="31" cy="9" r="4.5" fill="#e8a317"/></svg><span>Rahat<small>Disaster Relief Management</small></span></a>
+      <p>One place to record requests from affected areas, rank them by urgency, share out limited supplies and keep clear records.</p>
+    </div>
+    <div><h4>Company</h4><ul><li><a href="services.html">Services</a></li><li><a href="impact.html">Impact</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="about.html">About and contact</a></li></ul></div>
+    <div><h4>Use Rahat</h4><ul><li><a href="request.html">Request relief</a></li><li><a href="portal.html">Management portal</a></li></ul></div>
+    <div class="copy">&copy; 2026 Rahat. Designed and developed by Sufyan Rashad Khokhar, Rameez Yaseen, Shahzadi Wafa and Haleema Zafar, Air University Islamabad. Rahat is a concept project; all sample data is fictional.</div>
+  </div>
+</footer>
+<script src="request.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
